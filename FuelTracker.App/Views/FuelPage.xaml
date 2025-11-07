@@ -1,0 +1,37 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewmodels="clr-namespace:FuelTracker.App.ViewModels"
+             x:Class="FuelTracker.App.Views.FuelPage"
+             Title="Fuel Tracker">
+
+    <ContentPage.BindingContext>
+        <viewmodels:FuelViewModel />
+    </ContentPage.BindingContext>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Entry x:Name="kmEntry" Placeholder="Odometer (km)" Keyboard="Numeric" />
+            <Entry x:Name="litersEntry" Placeholder="Liters" Keyboard="Numeric" />
+            <Entry x:Name="amountEntry" Placeholder="Amount (€)" Keyboard="Numeric" />
+            <Button Text="Add Fuel Entry" Clicked="OnAddClicked" />
+
+            <CollectionView ItemsSource="{Binding FuelEntries}">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame Margin="5" Padding="10">
+                            <VerticalStackLayout>
+                                <Label Text="{Binding DateUtc, StringFormat='Date: {0:dd.MM.yyyy}'}" FontAttributes="Bold"/>
+                                <Label Text="{Binding OdometerKm, StringFormat='Odometer: {0} km'}" />
+                                <Label Text="{Binding Liters, StringFormat='Liters: {0:F2}'}" />
+                                <Label Text="{Binding AmountEur, StringFormat='Amount: {0:C}'}" />
+                                <Label Text="{Binding ConsumptionPerKm, StringFormat='Consumption: {0:F3} L/km'}" />
+                            </VerticalStackLayout>
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
