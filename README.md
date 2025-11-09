@@ -1,7 +1,7 @@
 # FuelTracker
 
 A simple and efficient fuel tracking application.
-The solution consists of a backend (`FuelTracker.Api`) built with ASP.NET Core and a future .NET MAUI client (in progress).
+The solution consists of a backend (`FuelTracker.Api`) built with ASP.NET Core and a MAUI client (FuelTracker.App) under development..
 
 ## ✨ Features (Backend)
 
@@ -22,6 +22,7 @@ The solution consists of a backend (`FuelTracker.Api`) built with ASP.NET Core a
 * **Azure SQL Database**
 * **Swagger / Swashbuckle**
 * **.NET 8**
+* **.NET MAUI (Client)**
 
 ---
 
@@ -29,8 +30,8 @@ The solution consists of a backend (`FuelTracker.Api`) built with ASP.NET Core a
 
 ```
 FuelTrackerSolution/
- ├─ FuelTracker.Api/         — backend API
- └─ (planned) FuelTracker.Maui/ — MAUI client
+├─ FuelTracker.Api/ — backend API (fully functional)
+└─ FuelTracker.App/ — MAUI client (implemented, pending deployment)
 ```
 
 ---
@@ -97,19 +98,28 @@ http://localhost:<port>/swagger
 
 ---
 
+## 📌 MAUI Client Status
+
+1. FuelTracker.App project is implemented with Pages, ViewModels, and Services using MVVM
+
+2. Currently cannot be launched due to deployment restrictions
+
+3. Code structure ready for submission
+
+---
+
 ## ✅ Project Status
 
 ✔ Backend fully operational
-🔧 MAUI client — under development
+🔧 MAUI client — implemented but pending deployment
 
 ---
 
 ## 📌 Roadmap
-
-* Add MAUI mobile client
+* Deploy API to Azure App Service
+* Add MAUI mobile client deployment
 * Add authentication
 * Add fuel consumption charts
-* Deploy API to Azure App Service
 * Publish mobile app
 
 ---
