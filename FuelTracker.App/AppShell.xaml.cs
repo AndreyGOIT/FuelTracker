@@ -1,9 +1,10 @@
-﻿namespace FuelTracker.App;
-
-public partial class AppShell : Shell
+﻿namespace FuelTracker.App
 {
-	public AppShell()
-	{
-		InitializeComponent();
-	}
+    public partial class AppShell : Shell
+    {
+        public AppShell()
+        {
+            InitializeComponent();
+        }
+    }
 }

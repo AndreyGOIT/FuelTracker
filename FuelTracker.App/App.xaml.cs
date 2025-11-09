@@ -1,14 +1,13 @@
-﻿namespace FuelTracker.App;
+﻿using FuelTracker.App.Views;
 
-public partial class App : Application
+namespace FuelTracker.App
 {
-	public App()
-	{
-		InitializeComponent();
-	}
-
-	protected override Window CreateWindow(IActivationState? activationState)
-	{
-		return new Window(new AppShell());
-	}
+    public partial class App : Application
+    {
+        public App(FuelListPage page)
+        {
+            InitializeComponent();
+            MainPage = new NavigationPage(page);
+        }
+    }
 }
